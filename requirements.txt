@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+transformers
+torch
+scikit-learn
+datasets
+sentence-transformers
+chromadb
+nltk
+apache-airflow
+accelerate
